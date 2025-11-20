@@ -1,0 +1,137 @@
+* {
+	margin: 0;
+	padding: 0;
+	font-family: Fraunces;
+}
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+.top {
+	position: relative;
+	padding-bottom: 64px;
+	background-color: #fcf8ff;
+}
+.blue {
+	background-color: #24053e;
+	padding: 12px 8px 50px 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+.magouillage {
+	width: 100%;
+	height: 75px;
+	border-radius: 60%;
+	background-color: #24053e;
+	position: absolute;
+	top: 268px;
+	left: -1px;
+	z-index: 0;
+}
+.position {
+	position: absolute;
+	left: 20px;
+	top: 275px;
+}
+.top1 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.top2 {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	align-items: center;
+}
+button {
+	width: max-content;
+	background: var(--color-green, #44ffa1);
+	padding: 8px 12px;
+	border: none;
+	color: #24053e;
+	font-size: 1rem;
+	font-weight: 700;
+}
+span,
+.underline {
+	text-decoration: underline #44ffa1;
+	color: white;
+}
+.underline {
+	font-weight: 700px;
+	font-size: 1rem;
+}
+h1 {
+	font-size: 3.5rem;
+	font-weight: 600;
+	text-align: center;
+	color: white;
+}
+.mid {
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 24px;
+	padding: 48px 16px;
+	margin-top: 64px;
+}
+.first,
+.second,
+.third {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+	color: #24053e;
+}
+.titre {
+	display: flex;
+	justify-content: center;
+	border: 1px solid #584d62;
+	width: max-content;
+	padding: 8px 14px;
+	border-radius: 99999px;
+}
+.couleur {
+	background-color: #fcf8ff;
+	position: relative;
+}
+.bottom {
+	background-color: white;
+	position: relative;
+}
+.magouillage2 {
+	width: 100%;
+	height: 75px;
+	border-radius: 60%;
+	background-color: #fcf8ff;
+	position: absolute;
+	top: 978px;
+	left: -1px;
+	z-index: -1;
+}
+.rond {
+	background-color: #44ffa1;
+	width: max-content;
+	position: absolute;
+	left: 70px;
+	z-index: -1;
+}
+.presentation {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-color: #24053e;
+    gap: 16px;
+    padding: 16px;
+}
+h2{
+    color: white;
+}
+.presentation2{
+    color: white;
+}

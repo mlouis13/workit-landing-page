@@ -32,8 +32,9 @@ main {
 }
 .position {
 	position: absolute;
-	left: 20px;
+	left: 27px;
 	top: 275px;
+	max-width: 100%;
 }
 .top1 {
 	display: flex;
@@ -103,6 +104,8 @@ h1 {
 .bottom {
 	background-color: white;
 	position: relative;
+	z-index: 1;
+	margin-top: 128px;
 }
 .magouillage2 {
 	width: 100%;
@@ -119,19 +122,34 @@ h1 {
 	width: max-content;
 	position: absolute;
 	left: 70px;
+	bottom: 100px;
 	z-index: -1;
+	max-width: 100%;
+	border-radius: 99999px;
+	overflow: hidden;
 }
+
 .presentation {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	background-color: #24053e;
-    gap: 16px;
-    padding: 16px;
+	gap: 16px;
+	padding: 16px;
 }
-h2{
-    color: white;
+h2 {
+	color: white;
 }
-.presentation2{
-    color: white;
+.presentation2 {
+	color: white;
+}
+.reseaux {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 32px;
+}
+.align {
+	display: flex;
+	gap: 16px;
 }
